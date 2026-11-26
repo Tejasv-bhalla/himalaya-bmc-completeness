@@ -1,0 +1,16 @@
+# Phase 5 experiment matrix. Each experiment overrides the baseline (config/bmc_baseline.yaml) and
+# the catalogue/station choices. Every run writes outputs/runs/<run_id>/ with a manifest.
+
+baseline:
+  description: "Baseline: k=4, mode, mbin 0.1, dbin 0.1, nmin 4, 200 bootstraps, harmonised magnitudes, aftershocks kept, stations reporting >=50% of epoch years"
+
+sensitivity:
+  k3:                {kth: 3, description: "4th -> 3rd nearest station (D10)"}
+  k5:                {kth: 5, description: "4th -> 5th nearest station (D10)"}
+  mbass:             {mc_method: mbass, nmin: 50, description: "Mc estimator mbass (rseismNet nmin default 50) (D12)"}
+  gft:               {mc_method: gft, nmin: 50, description: "Mc estimator gft (rseismNet nmin default 50) (D12)"}
+  nmin20:            {nmin: 20, description: "At least 20 events per circle instead of 4"}
+  dbin02:            {dbin_deg: 0.2, description: "Grid spacing 0.2 deg"}
+  no_aftershocks:    {drop_aftershocks: true, description: "Drop events within 90 days / 150 km after M>=7 mainshocks (D23)"}
+  published_mags:    {magnitude_column: magnitude, description: "NCS published magnitudes instead of harmonised (D07)"}
+  all_stations:      {station_set: all_reporting, description: "All stations with any NDI readings in the epoch (D20)"}

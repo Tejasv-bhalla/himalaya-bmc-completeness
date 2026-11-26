@@ -1,0 +1,21 @@
+# BMC baseline settings. These are SOFTWARE/PAPER EXAMPLE values (D13), not validated Himalayan choices.
+
+seed: 59912
+mc_method: "mode"          # MAXC; mbass/gft as comparators later (D12)
+mapping: "circle.opt"      # adaptive radius, as in the paper
+mbin: 0.1                  # magnitude bin width
+dbin_deg: 0.1              # grid spacing in DEGREES
+kth: 4                     # k=3,4,5 tested in sensitivity (D10)
+n_bootstrap: 200           # paper value; stability tested later
+nmin: 4                    # rseismNet default for "mode": implementation threshold, not a reliability claim
+prior_support: "calibrated" # D11/D22 SELECTED 2026-11-26 (out-of-sample test). run_bmc always computes all three
+                            # supports; this one is used for the maps (bmc_figures) and the sensitivity summary
+dist_calc: "haversine"
+
+# Taiwan default prior (bmc.prior.default, Mignan et al. 2011). Reference only — not Himalayan truth.
+# The code uses the identical constant bmc.TAIWAN_PRIOR (ported from rseismNet); this copy documents it, and
+# tests/test_provenance.py fails if the two ever differ.
+taiwan_prior:
+  3: {c1: 4.81, c2: 0.0883, c3: -4.36, sigma: 0.19}
+  4: {c1: 5.96, c2: 0.0803, c3: -5.80, sigma: 0.18}
+  5: {c1: 9.42, c2: 0.0598, c3: -9.60, sigma: 0.18}

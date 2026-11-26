@@ -1,0 +1,22 @@
+# References (verified 2026-11-26 via Crossref API, doi.org resolution, publisher/agency pages)
+
+- Aki, K. (1965). Maximum likelihood estimate of b in the formula log N = a − bM and its confidence limits. Bulletin of the Earthquake Research Institute, University of Tokyo, 43(2), 237–239.
+- Amorese, D. (2007). Applying a change-point detection method on frequency-magnitude distributions. Bulletin of the Seismological Society of America, 97(5), 1742–1749. https://doi.org/10.1785/0120060181
+- Avouac, J.-P. (2003). Mountain building, erosion, and the seismic cycle in the Nepal Himalaya. Advances in Geophysics, 46, 1–80. https://doi.org/10.1016/S0065-2687(03)46001-9
+- Avouac, J.-P., Ayoub, F., Leprince, S., Konca, O., & Helmberger, D. V. (2006). The 2005, Mw 7.6 Kashmir earthquake: sub-pixel correlation of ASTER images and seismic waveforms analysis. Earth and Planetary Science Letters, 249(3–4), 514–528. https://doi.org/10.1016/j.epsl.2006.06.025
+- Avouac, J.-P., Meng, L., Wei, S., Wang, T., & Ampuero, J.-P. (2015). Lower edge of locked Main Himalayan Thrust unzipped by the 2015 Gorkha earthquake. Nature Geoscience, 8(9), 708–711. https://doi.org/10.1038/ngeo2518
+- Bormann, P. (Ed.) (2012). New Manual of Seismological Observatory Practice 2 (NMSOP-2). IASPEI, GFZ German Research Centre for Geosciences, Potsdam. https://doi.org/10.2312/GFZ.NMSOP-2
+- Efron, B. (1979). Bootstrap methods: another look at the jackknife. The Annals of Statistics, 7(1), 1–26. https://doi.org/10.1214/aos/1176344552
+- Gutenberg, B., & Richter, C. F. (1944). Frequency of earthquakes in California. Bulletin of the Seismological Society of America, 34(4), 185–188. https://doi.org/10.1785/BSSA0340040185
+- International Seismological Centre (2026). On-line Bulletin. https://doi.org/10.31905/D808B830 (accessed 2026-11-25/26)
+- Lavé, J., & Avouac, J.-P. (2000). Active folding of fluvial terraces across the Siwaliks Hills, Himalayas of central Nepal. Journal of Geophysical Research, 105(B3), 5735–5770. https://doi.org/10.1029/1999JB900292
+- Mignan, A. (2019). rseismNet: Earthquake Frequency-Magnitude Distribution & Network Statistics, R package version 1.0.0 (MIT licence). https://github.com/amignan/rseismNet (commit 34264097, accessed 2026-11-25)
+- Mignan, A., & Chouliaras, G. (2014). Fifty years of seismic network performance in Greece (1964–2013): spatiotemporal evolution of the completeness magnitude. Seismological Research Letters, 85(3), 657–667. https://doi.org/10.1785/0220130209
+- Mignan, A., Werner, M. J., Wiemer, S., Chen, C.-C., & Wu, Y.-M. (2011). Bayesian estimation of the spatially varying completeness magnitude of earthquake catalogs. Bulletin of the Seismological Society of America, 101(3), 1371–1385. https://doi.org/10.1785/0120100223
+- Mignan, A., & Woessner, J. (2012). Estimating the magnitude of completeness for earthquake catalogs. Community Online Resource for Statistical Seismicity Analysis (CORSSA). https://doi.org/10.5078/corssa-00180805
+- National Center for Seismology (NCS), Ministry of Earth Sciences, Government of India. Earthquake archive https://riseq.seismo.gov.in/riseq/earthquake/archive; seismic network (stations) https://riseq.seismo.gov.in/riseq/ob_network (accessed 2026-11-25/26)
+- Ogata, Y., & Katsura, K. (1993). Analysis of temporal and spatial heterogeneity of magnitude frequency distribution inferred from earthquake catalogues. Geophysical Journal International, 113(3), 727–738. https://doi.org/10.1111/j.1365-246X.1993.tb04663.x
+- Storchak, D. A., Harris, J., Brown, L., Lieser, K., Shumba, B., Verney, R., Di Giacomo, D., & Korger, E. I. M. (2017). Rebuild of the Bulletin of the International Seismological Centre (ISC), part 1: 1964–1979. Geoscience Letters, 4, 32. https://doi.org/10.1186/s40562-017-0098-z
+- Styron, R., Taylor, M., & Okoronkwo, K. (2010). Database of active structures from the Indo-Asian collision. Eos, Transactions AGU, 91(20), 181–182. https://doi.org/10.1029/2010EO200001
+- Wiemer, S., & Wyss, M. (2000). Minimum magnitude of completeness in earthquake catalogs: examples from Alaska, the western United States, and Japan. Bulletin of the Seismological Society of America, 90(4), 859–869. https://doi.org/10.1785/0119990114
+- Woessner, J., & Wiemer, S. (2005). Assessing the quality of earthquake catalogues: estimating the magnitude of completeness and its uncertainty. Bulletin of the Seismological Society of America, 95(2), 684–698. https://doi.org/10.1785/0120040007

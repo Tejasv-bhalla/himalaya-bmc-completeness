@@ -1,0 +1,15 @@
+source_id,title,url,type,used_for,accessed,notes
+S1,Mignan et al. 2011 BSSA 101(3) 1371-1385,https://doi.org/10.1785/0120100223,paper,method,2026-11-25,Free PDF: https://www.gep.ncu.edu.tw/storage/thesis/2011/thesis_1392858544.pdf
+S2,rseismNet repository,https://github.com/amignan/rseismNet,software,reference implementation,2026-11-25,"v1.0.0, last commit 2019-07-06"
+S3,rseismNet bmc.prior docs,https://rdrr.io/github/amignan/rseismNet/man/bmc.prior.html,software docs,prior,2026-11-25,
+S4,rseismNet mc.geogr docs / bmc.R,https://rdrr.io/github/amignan/rseismNet/src/R/bmc.R,software source,"mapping, bootstrap",2026-11-25,
+S5,ISC Bulletin,https://www.isc.ac.uk/iscbulletin/,data provider,catalog,2026-11-25,
+S6,ISC FDSN event service,https://ftp.isc.ac.uk/fdsnws/event/1/,data API,catalog download,2026-11-25,Query host www.isc.ac.uk/fdsnws/event/1/query; format=text works (undocumented); csv rejected; default limit 40000
+S7,ISC review policy,https://isc.ac.uk/iscbulletin/review/,data policy,justify D04,2026-11-25,
+S8,ISC historical rebuild (Storchak et al. 2017),https://link.springer.com/article/10.1186/s40562-017-0098-z,paper,catalog history,,
+S9,NCS station inventory,https://riseq.seismo.gov.in/riseq/ob_network,data provider,stations,2026-11-25,~185 stations; installation + upgrade dates
+S10,NCS earthquake archive,https://riseq.seismo.gov.in/riseq/earthquake/archive,data provider,catalog,2026-11-25,POST form; region/magnitude filters work; 10000-row cap
+S11,ISC station registry,https://www.isc.ac.uk/stations/,data provider,non-NCS stations (D06),,
+S12,HimaTibetMap,https://github.com/HimaTibetMap/HimaTibetMap,GIS data,boundary,2026-11-25,shp/geojson/kml/gmt
+S13,Mignan & Chouliaras 2014 SRL,https://doi.org/10.1785/0220130209,paper,network epochs precedent,,
+S14,Mignan & Woessner 2012 CORSSA,https://doi.org/10.5078/corssa-00180805,paper,Mc estimators,,
