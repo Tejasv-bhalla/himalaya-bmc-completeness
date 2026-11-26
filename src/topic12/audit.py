@@ -103,10 +103,15 @@ def zones(lat: pd.Series, lon: pd.Series) -> pd.Series:
 
 
 def unmatched_large(mm: pd.DataFrame, ncs: pd.DataFrame, isc: pd.DataFrame) -> pd.DataFrame:
-    """Why do some ISC M>=5 events in the arc zone have no NCS match? Nearest NCS event within 10 min."""
+    """Why do some ISC M>=5 events have no NCS match? Nearest NCS event within 10 min.
+
+    Covers the arc zone and the study band: the band reaches into the Hindu Kush/Pamir and NE India
+    zones, so selecting by zone alone missed 6 unmatched in-band events.
+    """
     from .region import in_study_region
 
-    a = mm[(mm["zone"] == "Himalayan arc + foreland") & (mm["isc_mag"] >= 5) & ~mm["matched"]]
+    band = in_study_region(mm["lon"].to_numpy(), mm["lat"].to_numpy())
+    a = mm[((mm["zone"] == "Himalayan arc + foreland") | band) & (mm["isc_mag"] >= 5) & ~mm["matched"]]
     u = isc[isc["event_id"].isin(a["isc_event_id"])]
     rows = []
     for _, r in u.iterrows():
