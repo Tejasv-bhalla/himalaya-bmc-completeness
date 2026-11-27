@@ -47,6 +47,9 @@ python -m topic12.run_bmc baseline        # one BMC run (or an experiment name, 
 make setup-r && make reproduce-reference  # install rseismNet, then R vs Python parity (61 checks)
 python tools/compare_runs.py runs/<a> runs/<b>                       # determinism check
 python tools/make_cell_example.py <run_id> <lon> <lat> <epoch>       # recompute one grid cell
+python tools/show_results.py [run_id]     # headline numbers of a run, printed from its output files
+make demo                                 # rerun the baseline live (~2 min), check it, open a results page
+make demo-quick                           # results page of the presented run, without rerunning
 make lock                                 # update requirements.lock to the installed versions
 ```
 
@@ -59,7 +62,7 @@ src/topic12/   Python package: acquisition, parsing, audits, study region, BMC p
 config/        study.yaml (region, grid, periods), bmc_baseline.yaml (BMC settings), experiments.yaml (sensitivity)
 tests/         pytest suite and small fixtures
 r/             R script used only for the parity check against rseismNet
-tools/         run comparison and single-cell check
+tools/         run comparison, single-cell check, results summary, live demo
 docs/          ARCHITECTURE.md (how the code runs), rseismnet_port_notes.md (parity with R)
 research/      decision_register.csv (every study choice, with evidence), source_registry.csv, references.md
 data/          raw/, interim/, processed/ are created by the pipeline; metadata/fetch_log.jsonl logs our downloads

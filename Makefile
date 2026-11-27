@@ -89,5 +89,13 @@ historical: design
 
 pipeline: bmc historical
 
+# ---------------------------------------------------------------- live demonstration
+.PHONY: demo demo-quick
+demo:
+	$(PY) tools/demo.py
+
+demo-quick:
+	$(PY) tools/demo.py --quick
+
 # Report and slide builds are kept outside the repository (local.mk, git-ignored).
 -include local.mk
