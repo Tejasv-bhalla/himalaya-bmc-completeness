@@ -26,7 +26,7 @@ The choice of Mc estimator moves values by 0.1–0.3, and the posterior σ is a 
 
 ## Quick start
 
-Requires Python 3.11+ (developed on 3.13) and `make`. R is needed only for the parity check.
+Requires Python 3.12+ (developed on 3.13; the pinned versions in requirements.lock need 3.12) and `make`. R is needed only for the parity check.
 
 ```bash
 make setup      # .venv with the exact versions in requirements.lock

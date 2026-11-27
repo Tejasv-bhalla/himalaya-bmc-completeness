@@ -41,12 +41,15 @@ SECTORS = ([0, 81, 88, 92, 200], ["NW Himalaya", "Nepal", "Sikkim–Bhutan", "Ar
 CELL = (80.1, 29.9, "2020-2024")
 
 
+GOOD, BAD = "\033[32m✓\033[0m", "\033[31m✗\033[0m"
+
+
 def step(n: int, text: str) -> None:
     print(f"\n\033[1m[{n}/4] {text}\033[0m", flush=True)
 
 
 def ok(text: str) -> None:
-    print(f"   \033[32m✓\033[0m {text}", flush=True)
+    print(f"   {GOOD} {text}", flush=True)
 
 
 def sha(p: Path) -> str:
@@ -63,7 +66,7 @@ def inputs() -> pd.DataFrame:
     want = {Path(i["path"]).name: i["sha256"] for i in man["inputs"]}
     for name in ("analysis_catalog.csv", "stations_by_epoch.csv", "region_band.geojson"):
         same = sha(PROC / name) == want.get(name)
-        print(f"   {'\033[32m✓\033[0m' if same else '\033[31m✗\033[0m'} {name} "
+        print(f"   {GOOD if same else BAD} {name} "
               f"{'identical to' if same else 'DIFFERS from'} the presented run's input", flush=True)
     return t
 
@@ -101,7 +104,7 @@ def check(run_id: str) -> bool:
         s = sha(a) == sha(b)
         same &= s
         n = sum(1 for _ in a.open()) - 1
-        print(f"   {'\033[32m✓\033[0m' if s else '\033[31m✗\033[0m'} {f}: {n:,} rows, "
+        print(f"   {GOOD if s else BAD} {f}: {n:,} rows, "
               f"{'byte-identical to' if s else 'DIFFERENT from'} the presented run", flush=True)
     return same
 
@@ -280,7 +283,7 @@ def main() -> None:
     c = calibrated(run_id)
     maps(c)
     arc(c)
-    (OUT / "results.html").write_text(page(run_id, secs, same, inp, c))
+    (OUT / "results.html").write_text(page(run_id, secs, same, inp, c), encoding="utf-8")
     ok(f"written {OUT.relative_to(ROOT)}/results.html")
     if run_id != PRESENTED:  # keep outputs/runs/ as presented: `make report` / `make deck` use the newest baseline
         dest = OUT / "runs" / run_id

@@ -2,7 +2,7 @@
 name = "topic12"
 version = "0.1.0"
 description = "Bayesian magnitude of completeness (Mignan et al. 2011) applied to the Himalayas"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
     "numpy",
     "pandas",
