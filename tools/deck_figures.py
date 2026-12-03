@@ -66,7 +66,7 @@ def region():
     ax.fill(BAND[:, 0], BAND[:, 1], fc="none", ec=INK, lw=1.4, label="study band")
     for s in front_segments():
         ax.plot(s["coords"][:, 0], s["coords"][:, 1], "-", c=RED, lw=2)
-    ax.plot([], [], "-", c=RED, lw=2, label="frontal thrust")
+    ax.plot([], [], "-", c=RED, lw=2, label="Himalayan front")
     st = SBE[SBE["selected"]].drop_duplicates("code")
     ax.scatter(st["lon"], st["lat"], marker="^", s=40, c="white", ec=BLUE, lw=1.2, zorder=5,
                label=f"stations used ({len(st)})")
