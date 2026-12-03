@@ -90,12 +90,20 @@ historical: design
 pipeline: bmc historical
 
 # ---------------------------------------------------------------- live demonstration
-.PHONY: demo demo-quick
+.PHONY: demo demo-quick demo-full demo-full-fast
 demo:
 	$(PY) tools/demo.py
 
 demo-quick:
 	$(PY) tools/demo.py --quick
+
+# rebuild every result and all 27 figures of the paper from data/raw in a separate copy, and compare
+# (about 20 minutes); demo-full-fast reuses the four slowest analyses (about 6 minutes)
+demo-full:
+	$(PY) tools/demo_full.py
+
+demo-full-fast:
+	$(PY) tools/demo_full.py --fast
 
 # Report and slide builds are kept outside the repository (local.mk, git-ignored).
 -include local.mk
